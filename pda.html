@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PDA - Panel de Control</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.socket.io/4.5.4/socket.io.min.js"></script>
+</head>
+<body>
+    <div class="pda-container">
+        <!-- Header con hora -->
+        <div class="pda-header">
+            <div class="logo-small">📱</div>
+            <div class="hora" id="horaActual">--:--:--</div>
+            <div class="user-info">
+                <span id="userNombre"></span> | 
+                <span id="userRama" class="rama-badge"></span>
+            </div>
+            <button onclick="logout()" class="logout-btn">🚪 Salir</button>
+        </div>
+
+        <!-- Menú principal -->
+        <div class="pda-menu">
+            <button class="menu-btn" data-view="radio">📻 Radio</button>
+            <button class="menu-btn" data-view="avisos">📢 Avisos Discord</button>
+            <button class="menu-btn" data-view="dashboard">📊 Dashboard</button>
+            
+            <!-- Menú de Policía -->
+            <div id="policia-menu" style="display:none;">
+                <button class="menu-btn" data-view="informes">📄 Informes</button>
+                <button class="menu-btn" data-view="denuncias">⚠️ Denuncias</button>
+                <button class="menu-btn" data-view="busca">🔍 Busca y Captura</button>
+                <button class="menu-btn" data-view="registroP">👤 Registro Personas</button>
+                <button class="menu-btn" data-view="registroV">🚗 Registro Vehículos</button>
+                <button class="menu-btn" data-view="patrullas">🚔 Patrullas</button>
+            </div>
+            
+            <!-- Menú de EMS -->
+            <div id="ems-menu" style="display:none;">
+                <button class="menu-btn" data-view="ems">🚑 Sistema EMS</button>
+                <button class="menu-btn" data-view="hospitales">🏥 Hospitales</button>
+                <button class="menu-btn" data-view="ambulancias">🚑 Ambulancias</button>
+            </div>
+            
+            <!-- Menú de Ejército -->
+            <div id="ejercito-menu" style="display:none;">
+                <button class="menu-btn" data-view="ejercito">⚔️ Operaciones</button>
+                <button class="menu-btn" data-view="vehiculosMilitares">🚛 Vehículos Militares</button>
+                <button class="menu-btn" data-view="zonasRestringidas">🚫 Zonas Restringidas</button>
+            </div>
+            
+            <!-- Menú de Unidad Secreta (ve todo + extras) -->
+            <div id="secreto-menu" style="display:none;">
+                <button class="menu-btn special" data-view="misiones">🕵️ Misiones Secretas</button>
+                <button class="menu-btn special" data-view="informesUS">📑 Informes US</button>
+                <button class="menu-btn special" data-view="radio-secreta">📡 Canal Secreto</button>
+                <button class="menu-btn special" data-view="operacionesEncubiertas">🎭 Operaciones Encubiertas</button>
+            </div>
+        </div>
+
+        <!-- Área de contenido dinámico -->
+        <div id="contenido" class="pda-content">
+            <div class="welcome-message">
+                <p>✅ Sistema conectado</p>
+                <p>Selecciona una opción del menú para comenzar</p>
+            </div>
+        </div>
+        
+        <!-- Status bar -->
+        <div class="pda-footer">
+            <span id="statusConexion">🔴 Conectando...</span>
+            <span>📡 Discord Link Activado</span>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

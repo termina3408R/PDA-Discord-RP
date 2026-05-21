@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - PDA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="login-box">
+            <div class="logo">🔒</div>
+            <h2>IDENTIFICACIÓN OFICIAL</h2>
+            <p>Ingrese sus credenciales para acceder</p>
+            <form id="loginForm">
+                <input type="text" id="nombre" placeholder="Nombre completo" required>
+                <input type="text" id="rama" placeholder="Rama (Policia/EMS/Ejercito/UnidadSecreta)" required>
+                <input type="password" id="clave" placeholder="Clave de acceso" required>
+                <button type="submit">✅ INGRESAR A PDA</button>
+            </form>
+            <div id="errorMsg" class="error"></div>
+            <div class="demo-creds">
+                <p><strong>📝 Credenciales de prueba:</strong></p>
+                <p>Policía: Andrés López / POL2025</p>
+                <p>EMS: María Gómez / EMS123</p>
+                <p>Ejército: Carlos Ruiz / ARM456</p>
+                <p>Unidad Secreta: Laura Solís / SEC789</p>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

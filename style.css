@@ -1,0 +1,287 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', 'Courier New', monospace;
+    background: linear-gradient(135deg, #0a0a0a, #1a1a2e);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+}
+
+/* Pantalla de inicio */
+.pda-screen, .login-box {
+    background: rgba(0, 0, 0, 0.9);
+    border: 2px solid #00ff88;
+    border-radius: 20px;
+    padding: 40px;
+    text-align: center;
+    color: #00ff88;
+    box-shadow: 0 0 30px rgba(0, 255, 136, 0.3);
+    backdrop-filter: blur(10px);
+}
+
+.logo {
+    font-size: 60px;
+    margin-bottom: 20px;
+}
+
+.pda-screen h1 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+    letter-spacing: 2px;
+}
+
+.pda-screen h2 {
+    font-size: 1.2em;
+    margin-bottom: 30px;
+    color: #cccccc;
+}
+
+.ramas {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+}
+
+.ramas span {
+    background: rgba(0, 255, 136, 0.1);
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 0.9em;
+    border: 1px solid #00ff88;
+}
+
+/* Login */
+.login-box input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    background: #0a0a0a;
+    border: 1px solid #00ff88;
+    color: #00ff88;
+    border-radius: 8px;
+    font-family: monospace;
+    font-size: 1em;
+}
+
+.login-box input:focus {
+    outline: none;
+    box-shadow: 0 0 10px #00ff88;
+}
+
+button {
+    background: linear-gradient(135deg, #00ff88, #00cc66);
+    color: #000;
+    border: none;
+    padding: 12px 30px;
+    margin: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    font-size: 1em;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 20px rgba(0, 255, 136, 0.4);
+}
+
+.error {
+    color: #ff4444;
+    margin-top: 10px;
+    padding: 10px;
+    background: rgba(255, 68, 68, 0.1);
+    border-radius: 8px;
+}
+
+.demo-creds {
+    margin-top: 20px;
+    padding: 15px;
+    background: rgba(0, 255, 136, 0.05);
+    border-radius: 10px;
+    font-size: 0.85em;
+    color: #aaaaaa;
+}
+
+/* PDA Principal */
+.pda-container {
+    background: #0a0a0a;
+    border: 2px solid #00ff88;
+    border-radius: 20px;
+    width: 100%;
+    max-width: 1400px;
+    min-height: 600px;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 0 40px rgba(0, 255, 136, 0.2);
+}
+
+.pda-header {
+    background: linear-gradient(135deg, #00ff8820, #00cc6620);
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #00ff88;
+    border-radius: 18px 18px 0 0;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.logo-small {
+    font-size: 28px;
+}
+
+.hora {
+    font-size: 1.5em;
+    color: #00ff88;
+    font-weight: bold;
+    font-family: monospace;
+}
+
+.user-info {
+    font-size: 1em;
+    background: rgba(0, 255, 136, 0.1);
+    padding: 5px 15px;
+    border-radius: 20px;
+}
+
+.rama-badge {
+    color: #00ff88;
+    font-weight: bold;
+}
+
+.logout-btn {
+    background: #ff4444;
+    color: white;
+    padding: 8px 20px;
+}
+
+.pda-menu {
+    padding: 15px;
+    border-bottom: 1px solid #00ff88;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    background: rgba(0, 0, 0, 0.5);
+}
+
+.menu-btn {
+    background: #1a1a1a;
+    color: #00ff88;
+    border: 1px solid #00ff88;
+    padding: 8px 16px;
+    font-size: 0.9em;
+}
+
+.menu-btn.special {
+    background: #ff444420;
+    border-color: #ff4444;
+    color: #ff4444;
+}
+
+.menu-btn:hover {
+    background: #00ff88;
+    color: #000;
+}
+
+.pda-content {
+    padding: 20px;
+    min-height: 450px;
+    color: #00ff88;
+    background: rgba(0, 0, 0, 0.3);
+}
+
+.welcome-message {
+    text-align: center;
+    padding: 50px;
+    color: #666;
+}
+
+.pda-footer {
+    padding: 10px 20px;
+    border-top: 1px solid #00ff88;
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.8em;
+    color: #666;
+    background: #050505;
+    border-radius: 0 0 18px 18px;
+}
+
+/* Contenido dinámico */
+.aviso {
+    background: rgba(0, 255, 136, 0.05);
+    border-left: 3px solid #00ff88;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 5px;
+}
+
+.aviso strong {
+    color: #00ff88;
+}
+
+#chatRadio {
+    background: #000;
+    border-radius: 10px;
+    font-family: monospace;
+}
+
+input, textarea, select {
+    background: #1a1a1a;
+    border: 1px solid #00ff88;
+    color: #00ff88;
+    padding: 10px;
+    border-radius: 8px;
+    font-family: monospace;
+}
+
+input:focus, textarea:focus {
+    outline: none;
+    box-shadow: 0 0 10px #00ff88;
+}
+
+/* Scrollbar personalizada */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #1a1a1a;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #00ff88;
+    border-radius: 4px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .pda-header {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .menu-btn {
+        width: calc(50% - 8px);
+    }
+    
+    .pda-screen h1 {
+        font-size: 1.8em;
+    }
+}
